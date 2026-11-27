@@ -1,10 +1,17 @@
-- 👋 Hi, I’m @diesel12-desi
-- 👀 I’m interested in building industry-valued skills and pursuing mid-senior level managerial positions 
-- 🌱 I’m currently learning analytics at the Georgia Institute of Technology Online
-- 💞️ I’m looking to collaborate on building a portfolio for a future career
-- 📫 How to reach me https://www.linkedin.com/in/andrewschnur1/
+# Hi, I'm Andrew Schnur 👋
 
-<!---
-diesel12-desi/diesel12-desi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a **Senior Solution Engineer at Salesforce**, building solutions that help solve business problems. I work at the intersection of business and technology—understanding what organizations need, shaping those needs into practical solutions, and helping teams see how technology can drive meaningful outcomes.
+
+### What I do
+- Discover business goals, challenges, and requirements through thoughtful conversations with stakeholders.
+- Design and communicate solution approaches that connect business needs with technology.
+- Translate complex concepts into clear stories, demonstrations, and recommendations.
+- Collaborate across teams to develop solutions and move ideas toward implementation.
+- Focus on practical, outcome-oriented problem solving and continuous improvement.
+
+### Education
+- **Master's degree**, Georgia Institute of Technology
+- **Undergraduate degree**, United States Naval Academy
+
+### Connect
+- [LinkedIn](https://www.linkedin.com/in/andrewschnur1/)
